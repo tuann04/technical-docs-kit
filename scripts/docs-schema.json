@@ -1,0 +1,63 @@
+{
+  "tutorials": [
+    "Prerequisites",
+    "Learning objectives",
+    "Steps",
+    "Expected result",
+    "Next steps"
+  ],
+  "guides": [
+    "Goal",
+    "Prerequisites",
+    "Procedure",
+    "Verification",
+    "Troubleshooting"
+  ],
+  "reference": [
+    "Overview",
+    "Interface",
+    "Behavior",
+    "Errors",
+    "Examples"
+  ],
+  "explanation": [
+    "Overview",
+    "Concepts",
+    "How it works",
+    "Trade-offs",
+    "Related resources"
+  ],
+  "architecture": [
+    "Introduction and Goals",
+    "Architecture Constraints",
+    "Context and Scope",
+    "Solution Strategy",
+    "Building Block View",
+    "Runtime View",
+    "Deployment View",
+    "Crosscutting Concepts",
+    "Architecture Decisions",
+    "Quality Requirements",
+    "Risks and Technical Debt",
+    "Glossary"
+  ],
+  "architecture/adr": [
+    "Status",
+    "Context",
+    "Decision",
+    "Alternatives",
+    "Consequences"
+  ],
+  "rfcs": [
+    "Status",
+    "Summary",
+    "Motivation",
+    "Non-goals",
+    "Proposed design",
+    "Alternatives",
+    "Security and privacy",
+    "Rollout and rollback",
+    "Testing and validation",
+    "Open questions"
+  ]
+}

@@ -1,0 +1,31 @@
+name: Documentation quality
+
+on:
+  pull_request:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  docs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate document structure and local links
+        run: |
+          python3 -m unittest discover -s scripts -p 'test_*.py'
+          python3 scripts/validate_docs.py
+      - name: Markdownlint
+        uses: DavidAnson/markdownlint-cli2-action@v20
+      - name: Vale writing style
+        uses: errata-ai/vale-action@v2
+        with:
+          files: docs
+          fail_on_error: true
+          reporter: local
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
